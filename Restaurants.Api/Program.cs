@@ -16,7 +16,7 @@ builder.Services.AddControllers();
 builder.Services.AddScoped<ErrorHandlingMiddle>();
 
 builder.Services.AddApplication();
-builder.Services.AddInfrastructure(builder.Configuration);
+builder.Services.AddInfrastructure(builder.Configuration); 
 builder.Host.UseSerilog((context, configuration) =>
  configuration.ReadFrom.Configuration(context.Configuration)
 );

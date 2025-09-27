@@ -15,7 +15,7 @@ namespace Restaurants.Application.Restaurants.Queries.GetRestaurantById
     {
         private readonly IRestaurantsRepository restaurantsRepository;
         private readonly ILogger<GetRestaurantByIdQuery> logger;
-
+       
         public GetRestaurantByIdQueryHandler(IRestaurantsRepository _restaurantsRepository , ILogger<GetRestaurantByIdQuery> _logger)
         {
             restaurantsRepository = _restaurantsRepository;
