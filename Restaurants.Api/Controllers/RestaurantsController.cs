@@ -67,18 +67,9 @@ namespace Restaurants.Api.Controllers
         public async Task<IActionResult> UpdateRestaurant([FromRoute] int id , UpdateRestaurantCommand command)
         {
             command.Id = id;
-            var isUpdated = await mediator.Send(command);
+             await mediator.Send(command);
 
-            if (isUpdated)
-            {
-                return NoContent();
-
-            }
-            else
-            {
-
-                return NotFound();
-            }
+            return NoContent();
         }
 
     }

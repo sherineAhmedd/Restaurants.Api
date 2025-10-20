@@ -25,7 +25,7 @@ namespace Restaurants.Application.Restaurants.Commands.CreateRestaurant
         public string? City { get; set; }
         public string? Street { get; set; }
 
-        [RegularExpression(@"/d{2}-/d{3}$", ErrorMessage = "please provide a valid postal code(XX-XXX)")]
+        [RegularExpression(@"^\d{5}$", ErrorMessage = "please provide a valid 5-digit postal code")]
         public string? PostalCode { get; set; }
     }
 }
